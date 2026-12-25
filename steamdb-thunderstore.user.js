@@ -1,10 +1,11 @@
 // ==UserScript==
 // @name         SteamDB Mods: Thunderstore
 // @namespace    https://steamdb.info/
-// @version      0.2.2
+// @version      0.2.3
 // @description  Adds a source switcher to SteamDB's Mods tab with a Thunderstore-native view styled like SteamDB's Nexus stats.
 // @author       local
 // @match        https://steamdb.info/app/*/mods**
+// @match        https://steamdb.info/app/*/mods/**
 // @run-at       document-idle
 // @noframes
 // @grant        GM_getValue
