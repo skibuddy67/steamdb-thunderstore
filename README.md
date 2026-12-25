@@ -40,22 +40,6 @@ The userscript needs `@connect thunderstore.io` for API requests; it is already
 in the header. `GM_xmlhttpRequest` is used because Thunderstore's API does not
 send CORS headers.
 
-## Good to know
-
-- Thunderstore exposes no unique downloads, unique mod users or historical
-  download series. **Active modders** counts authors who published a version
-  that month; **Mod downloads** assigns each version's lifetime downloads to its
-  release month. Both are labelled as derived. Period pills (`1w`-`1y`) and
-  sparklines are disabled because that data does not exist publicly.
-- Chart history uses the full community package dump and is fetched for
-  communities with up to **3,000 packages**. Content Warning and PEAK fit;
-  Valheim, Risk of Rain 2 and Lethal Company do not. Larger communities still get
-  totals, popular mods and trending; the chart cards say history is unavailable.
-- Thunderstore has no Steam AppID field, so matching is by game title. Use
-  `Change game` if a community is missing or mismatched.
-- Community totals come from Thunderstore's cached aggregates and can lag the
-  package listing slightly.
-
 ## Status
 
 Early days: **v0.2.1**. Tested against the live Thunderstore API and a headless
